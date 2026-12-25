@@ -1,3 +1,7 @@
 User-agent: *
 Disallow:
 Sitemap: https://badhon495.github.io/sitemap.xml
+Sitemap: https://badhon495.github.io/bracu-cgpa-calculator/sitemap.xml
+Sitemap: https://badhon495.github.io/just-apply/sitemap.xml
+Sitemap: https://badhon495.github.io/Routine2Calendar/sitemap.xml
+Sitemap: https://badhon495.github.io/should-i-retake/sitemap.xml
